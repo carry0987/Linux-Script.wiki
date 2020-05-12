@@ -1,3 +1,5 @@
-Welcome to the Linux-Script wiki!
+Welcome to the Linux-Script wiki
 
 Just put some tutorials here
+
+* [Set BBR & SSR with GCP](../Build-SSR-Server-On-GCP)
