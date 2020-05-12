@@ -67,5 +67,5 @@ wget -N --no-cache --no-check-certificate https://raw.githubusercontent.com/carr
 5. Finish
 
 ### Other
-You can check the billing here
+You can check the billing here  
 [GCP-Billing](https://console.cloud.google.com/billing/)
